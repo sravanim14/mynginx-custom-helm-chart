@@ -2,6 +2,17 @@ apiVersion: v1
 entries:
   mynginx-custom-chart:
   - apiVersion: v2
+    appVersion: 0.2.0
+    created: "2026-04-11T22:20:06.000843902Z"
+    description: A Custom Helm chart with Nginix for Kubernetes. This Chart is created
+      from the Starter Chart - mystarterchart
+    digest: 257eb921e3b6df1e6ebfabe19d7c5114740a45ca342ca8dfb2d9c1c4c54273e8
+    name: mynginx-custom-chart
+    type: application
+    urls:
+    - https://github.com/sravanim14/mynginx-custom-helm-chart/releases/download/mynginx-custom-chart-0.2.0/mynginx-custom-chart-0.2.0.tgz
+    version: 0.2.0
+  - apiVersion: v2
     appVersion: 0.1.0
     created: "2026-04-08T22:34:58.556023318Z"
     description: A Custom Helm chart with Nginix for Kubernetes. This Chart is created
@@ -12,4 +23,4 @@ entries:
     urls:
     - https://github.com/sravanim14/mynginx-custom-helm-chart/releases/download/mynginx-custom-chart-0.1.0/mynginx-custom-chart-0.1.0.tgz
     version: 0.1.0
-generated: "2026-04-08T22:34:58.556181813Z"
+generated: "2026-04-11T22:20:06.000851717Z"
